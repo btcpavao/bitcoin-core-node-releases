@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "release": "v0.1.0-rc.5",
+  "release_kind": "prerelease",
+  "artifact": {
+    "filename": "bitcoin-core-node-v0.1.0-rc.5-core32.1-amd64.iso",
+    "sha256": "57986619b80e490311e770a23fe761f8193f41fafc2a8f875620c2b826804f58",
+    "bytes": 1800142848
+  },
+  "built_on": "2026-11-29",
+  "promotion_prepared_on": "2026-11-30",
+  "embedded_build_id": "20261129T163418Z-focusfix-test1",
+  "embedded_original_name": "bitcoin-core-node-v0.1.0-rc.4-focusfix-test.1-amd64.iso",
+  "promotion_method": "Exact tested bytes; public filename changed to RC5 without rebuilding or restamping the ISO.",
+  "original_local_test_labels": "LOCAL TEST ONLY and publication:none fields are preserved build-time history; this release promotes those same bytes.",
+  "build_method": "Targeted source-rebuilt native partition module over 341 verified RC4 package files; assembled derivative package, actual dpkg installation in a disposable QEMU guest, metadata-preserving SquashFS overlay, xorriso hybrid replay.",
+  "full_debian_package_rebuild": false,
+  "platform": {
+    "architecture": "amd64",
+    "distribution": "Debian GNU/Linux 13 (Trixie)",
+    "bitcoin_core": "32.1",
+    "native_installer_package": "3.3.14-1+corenode7focusfix1"
+  },
+  "source_date_epoch": 1795970058,
+  "original_source_fix_commit": "2deba81c9749a1a12b9fa63f95d1ad6ea40883a4",
+  "original_archived_source_commit": "9e48f03c1e80cd6b6eeaa2c4c902ec406ed4bc08",
+  "archival_release_source_commit": "f6d66307bbe46a95886168f6e1c636d3fcbb1d97",
+  "base_iso_sha256": "b25093180bb9b8f57adf2163634be3473fbc0f5163e9fcb05008651f2e0f6da7",
+  "base_rootfs_sha256": "0fd07b903bdedd1bdef63c917164f37b17d9b01dd574f9e53d8daf928c414475",
+  "embedded_rootfs": {
+    "sha256": "1954bd39a50de14641f3e0ff454b3d408e52042eff8f0755e8e439d99ecbb130",
+    "bytes": 1424330752
+  },
+  "native_package_sha256": "833457dcb9d1b82a6559957a0b2d43112b7d89449dc76dac2f7f6c035232f277",
+  "native_partition_module_sha256": "c53db11e62292111ff666b3ce9aa118872bb9241394013a957fc8f79de917412",
+  "focus_patch_sha256": "a9d5bd3437692f49c4ec6ed2334ca5358308dd1d889a4bcd84fefd4e4282b8a2",
+  "changed_outer_iso_files": [
+    "/NODE-FOCUSFIX-TEST.json",
+    "/live/filesystem.packages",
+    "/live/filesystem.squashfs",
+    "/sha256sum.txt"
+  ],
+  "normal_and_t2_kernel_initrd_efi_boot_payload_unchanged_from_rc4": true,
+  "rootfs_changes": {
+    "changed_existing_paths": 7,
+    "new_documentation_paths": 2,
+    "unchanged_entries": 56076,
+    "hardlinks_and_capabilities_preserved": true
+  },
+  "package_manifest": {
+    "asset": "filesystem.packages",
+    "bytes": 24013,
+    "sha256": "61f50a2805e18bb56854ae5c43e1901a7b2767c7ff99b35d8b808705e67833c9"
+  },
+  "guide": {
+    "asset": "NODE-GUIDE.html",
+    "bytes": 76425,
+    "sha256": "95dd91f4212a206fbb1e66969e7011fe8e24be624c3425cac54cded880416fdb"
+  },
+  "reproducibility": "No independent whole-image byte-identical rebuild is claimed. Historical RC3 proof applies to different bytes.",
+  "details": "SOURCE-PROVENANCE.json and bitcoin-core-node-v0.1.0-rc.5-recipe-and-validation.tar.gz"
+}

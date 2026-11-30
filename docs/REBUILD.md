@@ -1,6 +1,6 @@
 # Build and compare a Bitcoin Core Node ISO
 
-> This guide and the existing rebuild workflow describe historical RC3. For current RC4 source, derivation inputs and verification scope, see [the RC4 release record](RELEASE-v0.1.0-rc.4.md). RC3 reproduction results do not establish reproduction of RC4.
+> This guide and the existing rebuild workflow describe historical RC3. For current RC5 source, derivation inputs and verification scope, see [the RC5 release record](https://github.com/btcpavao/bitcoin-core-node-releases/blob/v0.1.0-rc.5/docs/RELEASE-v0.1.0-rc.5.md). RC5 retains the exact tested focus-fix image and supplies its native-module, package, rootfs and ISO derivation records. An independent byte-identical rebuild of RC5 has not been demonstrated. RC3 reproduction results apply only to RC3. The [RC4 release record](RELEASE-v0.1.0-rc.4.md) remains available for its own source and test history.
 
 ## Bitcoin Core Node v0.1.0-rc.3
 

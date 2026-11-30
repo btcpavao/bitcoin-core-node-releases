@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "release": "v0.1.0-rc.5",
+  "iso_sha256": "57986619b80e490311e770a23fe761f8193f41fafc2a8f875620c2b826804f58",
+  "physical_t2_mac_tested": false,
+  "real_apfs_macos_preservation_tested": false,
+  "partition_resize_or_move_tested": false,
+  "secure_boot_tested": false,
+  "exact_rc5_uefi_vm_installation_and_independent_disk_boot": true,
+  "exact_rc5_full_preserved_ext4_data_partition_hash_checked": true,
+  "exact_rc5_bios_installation_tested": false,
+  "network_and_blockchain_sync_tested": false,
+  "independent_whole_image_reproduction": false,
+  "boundary": "ThinkCentre hosts a disposable UEFI VM; that result is generic virtual hardware/ext4 preservation evidence, not a physical Mac or APFS guarantee.",
+  "original_build_labels": "Unchanged focusfix-test.1 / LOCAL TEST ONLY / publication:none labels are historical build-time status.",
+  "pgp_at_initial_publication": "pending owner signatures; a checksum alone does not authenticate publisher",
+  "details": "ACCEPTANCE.json, SOURCE-PROVENANCE.json and release notes"
+}

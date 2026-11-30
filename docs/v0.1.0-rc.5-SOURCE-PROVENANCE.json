@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "release": "v0.1.0-rc.5",
+  "artifact_sha256": "57986619b80e490311e770a23fe761f8193f41fafc2a8f875620c2b826804f58",
+  "archival_release_source": {
+    "asset": "bitcoin-core-node-v0.1.0-rc.5-source.tar.gz",
+    "commit": "f6d66307bbe46a95886168f6e1c636d3fcbb1d97",
+    "sha256": "18e6226a76a4d52f5a0b0c5468023fbfced6c300479fbb7aadeff0a6a08bc721",
+    "bytes": 2174193,
+    "prefix": "bitcoin-core-node-v0.1.0-rc.5-source/",
+    "meaning": "Later source freeze carrying the exact checked seven-file fix on latest RC4 publication history. It is not the clean starting commit of a newly rebuilt ISO."
+  },
+  "actual_build_inputs": {
+    "base_published_release": "v0.1.0-rc.4",
+    "base_iso_sha256": "b25093180bb9b8f57adf2163634be3473fbc0f5163e9fcb05008651f2e0f6da7",
+    "base_archived_node_source": "8eae47cb3c2c67c7365dcfcc25af44cd5048baf3",
+    "focus_fix_commit": "2deba81c9749a1a12b9fa63f95d1ad6ea40883a4",
+    "original_local_test_archive_commit": "9e48f03c1e80cd6b6eeaa2c4c902ec406ed4bc08",
+    "focus_patch_sha256": "a9d5bd3437692f49c4ec6ed2334ca5358308dd1d889a4bcd84fefd4e4282b8a2",
+    "files_matching_tested_source": {
+      "docs/development/UI.md": "26bf618ca692f858595f4d142b7fe68627dd73b5f1030b3f8293905adc4bab3b",
+      "installer/README.md": "e749d8c7f5603fff7bb1e2af2605f8f65ba9f47d59533881f6724a907579286e",
+      "installer/VAULT-ORIGIN.json": "237f0e29f14518005573ac8707fc1c3120ad34efb4eca377f462892977019d92",
+      "installer/build-calamares.sh": "f171d28968aa759a9d5921e173341bf0b0e45428664af0c40611facc8f748d2b",
+      "installer/calamares/vault/native_ui_test.py": "ba7333975a12b4bf9a0c56fa29ab5e6f8db29fe31328e355c1f17bcd98ebea16",
+      "installer/calamares/vault/partition_focus_test.py": "14a18e543d6d9bbcd997e0dc7ad99ea75156f32eb1c2e7fb9363445e7bdf9f4b",
+      "installer/calamares/vault/shared/PartitionPage.cpp": "8aa06c0b39d5334d51046783dd217518ba353b6ea0243df3dc0bf2584c4b56bb"
+    }
+  },
+  "publication_history_base_commit": "1f8e8df4436a4a1b20962fe433fe73041f6bb8d1",
+  "native_corresponding_source": {
+    "asset": "calamares-3.3.14-1+corenode7focusfix1-source.tar.gz",
+    "version": "3.3.14-1+corenode7focusfix1",
+    "contents": [
+      "Original published RC4 Debian source bundle: upstream tarball, Debian patch archive, matching RC4 .dsc and package inventory",
+      "Exact complete applied Calamares source used for the focus module compile",
+      "Exact focus patch and native CMake/compiler/link/build records"
+    ],
+    "method": "Targeted native module compile and derivative package overlay. Original RC4 .dsc is retained as base provenance; no new focusfix1 .dsc or complete dpkg-buildpackage rebuild is asserted.",
+    "applied_source_sha256": "2e66c088eaba944079be6c26a0c3658441894f098a74a15c478faa36c67d3434",
+    "shared_template_sha256": "8aa06c0b39d5334d51046783dd217518ba353b6ea0243df3dc0bf2584c4b56bb",
+    "applied_partition_cpp_sha256": "2dbeb639195713a27f733b4ab17eed2301be04c6de67eff8fa2ade971aff3a71",
+    "substitution_note": "The applied native source matches the shared template after the existing Node substitutions: CORE_PRODUCT_NODE to true, core-vault-installer to core-node-installer, and Vault to Node."
+  },
+  "recipe_archive": {
+    "asset": "bitcoin-core-node-v0.1.0-rc.5-recipe-and-validation.tar.gz",
+    "sha256": "b04b50241a7ca3611540171c548c5d832833bc60dafc5d76ad1680fde00d892f",
+    "bytes": 7897721,
+    "description": "Original assembly scripts and scoped native, image-content, focus and ThinkCentre UEFI installation evidence; hashes of original evidence retained."
+  },
+  "embedded_identity": "20261129T163418Z-focusfix-test1 and original local-test provenance remain unchanged because publication does not alter the ISO.",
+  "rebuild_limit": "Recorded targeted derivation depends on exact RC4 base bytes and matching native source/toolchain. The historical public RC3 fresh-build workflow is not an RC5 reproducer.",
+  "third_party_license_notice": "THIRD_PARTY_NOTICES.md"
+}

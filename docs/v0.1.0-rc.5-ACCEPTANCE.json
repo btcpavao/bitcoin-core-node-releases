@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "release": "v0.1.0-rc.5",
+  "artifact": {
+    "filename": "bitcoin-core-node-v0.1.0-rc.5-core32.1-amd64.iso",
+    "sha256": "57986619b80e490311e770a23fe761f8193f41fafc2a8f875620c2b826804f58",
+    "bytes": 1800142848
+  },
+  "result": "PASS_WITH_EXPLICIT_SCOPE",
+  "native_focus": {
+    "result": "PASS",
+    "cases": 9,
+    "old_source_negative_control_failures": 4,
+    "scope": "Actual patched Advanced handlers with synthetic Qt disk models; no physical disk operations."
+  },
+  "exact_image_tcg_uefi_focus": {
+    "result": "PASS",
+    "date": "2026-11-29",
+    "fixture": "233.76 GiB virtual NVMe, 200 MiB EFI, 140 GiB synthetic APFS probe header and raw sentinels, 93 GiB ext4 BTCNODE. Not mountable macOS.",
+    "checks": [
+      "p3 selection retained after Edit/Format/OK",
+      "Space does not open erase warning",
+      "Review: p1 reused EFI without formatting, p2 preserved, p3 formatted",
+      "Deliberate keyboard Erase reachable; Cancel default preserves plan"
+    ],
+    "writes": 0,
+    "discards": 0,
+    "installation_performed": false
+  },
+  "exact_image_kvm_uefi_installation": {
+    "result": "PASS",
+    "date": "2026-11-30",
+    "host": "ThinkCentre; Debian 13 amd64; QEMU 10.0.13 with KVM",
+    "vm": "q35, OVMF UEFI, 2 vCPU, 4 GiB RAM, network none, no host block device or shared folders",
+    "disk": "64 GiB raw file-backed NVMe; 512 MiB EFI, 2 GiB real ext4 TEST-DATA, remaining BTCNODE root",
+    "gui_observations": {
+      "display": "1280x800 standard VGA",
+      "after_Edit_Format_OK_selection": "/dev/nvme0n1p3",
+      "space_opens_whole_disk_warning": false,
+      "format_flags": [
+        "No",
+        "No",
+        "Yes"
+      ],
+      "review_p1": "Reuse EFI; do not format",
+      "review_p2": "Keep unchanged",
+      "review_p3": "Format ext4; install Bitcoin Core Node",
+      "installation_completed_successfully": true,
+      "normal_final_installation_confirmation_shown": true,
+      "installed_desktop_booted_without_iso": true,
+      "mounted_root_device": "/dev/nvme0n1p3",
+      "mounted_root_uuid": "3d82db0f-10e4-4df4-89c1-6016f4ce7e31",
+      "mounted_efi_device": "/dev/nvme0n1p1",
+      "mounted_efi_uuid": "1234-ABCD",
+      "old_root_marker_absent": true,
+      "guest_shutdown": "Normal installer restart and ACPI installed-system shutdown; QEMU processes exited"
+    },
+    "focus_verification": {
+      "screenshots": {
+        "08-after-edit.png": "a1906ffca287ab9f015e481336c05b3b3d32977c4980f491e493cf988e1dfedd",
+        "09-after-space.png": "a1906ffca287ab9f015e481336c05b3b3d32977c4980f491e493cf988e1dfedd"
+      },
+      "identical_before_after_space": true,
+      "selected_partition": "/dev/nvme0n1p3",
+      "format_flags": [
+        "No",
+        "No",
+        "Yes"
+      ],
+      "pre_install_written_bytes": 0,
+      "pre_install_unmap_bytes": 0
+    },
+    "stopped_disk_checks": {
+      "partition_table_unchanged": true,
+      "disk_size_unchanged": true,
+      "p2_whole_partition_sha256_unchanged": true,
+      "efi_uuid_preserved": true,
+      "p2_uuid_preserved": true,
+      "efi_original_files_preserved": true,
+      "p3_ext4": true,
+      "p3_reformatted_uuid_changed": true,
+      "guarded_install_identity_matches": true,
+      "node_efi_loader_present": true,
+      "p2_files_preserved": true
+    },
+    "preserved_entire_test_data_partition_sha256": "c42d72bb52d18febf641acd6c5b3aa0cfa7cc795fc7de5aae344e66711459eb0",
+    "independent_review": [
+      "Full2GiB TEST-DATA hash and all3file hashes preserved",
+      "GPT/diskGUID/PARTUUIDs unchanged",
+      "EFI existing file and UUID preserved; expected new boot files and guarded identity present",
+      "Runtime root UUID matches stopped-disk inspection",
+      "Installed launch has noISO/CD and nohost block devices",
+      "All8key screenshot digests match; afterEdit and afterSpace identical"
+    ]
+  },
+  "evidence_sha256": {
+    "records/full-install-result.json": "ef30189306ea74743ee8895efb9c8eab7282f6e87ec613a33e26df97a4c93d8f",
+    "records/final-review.json": "f7478ede62ece1d34ea8bb02160298dcade1e5a4b04a4ea6553d3ae3f3b4f21d",
+    "uefi-test/after-installed.json": "e4e6860c05e9f5297d41d96178c21a324def1cae06beeae04bb98987ece8bc0e"
+  },
+  "evidence_archive": "bitcoin-core-node-v0.1.0-rc.5-recipe-and-validation.tar.gz",
+  "not_established": [
+    "Physical T2 Mac compatibility",
+    "Real APFS/macOS preservation",
+    "Partition resizing or moving",
+    "Secure Boot",
+    "New exact-image BIOS installation",
+    "Networking or blockchain synchronization",
+    "Independent whole-image reproducibility"
+  ],
+  "historical_evidence": "Original evidence records retain local-test/no-publication status at their observation date; this release separately records promotion of the same bytes."
+}
