@@ -94,9 +94,9 @@
     ]
   },
   "evidence_sha256": {
-    "records/full-install-result.json": "ef30189306ea74743ee8895efb9c8eab7282f6e87ec613a33e26df97a4c93d8f",
-    "records/final-review.json": "f7478ede62ece1d34ea8bb02160298dcade1e5a4b04a4ea6553d3ae3f3b4f21d",
-    "uefi-test/after-installed.json": "e4e6860c05e9f5297d41d96178c21a324def1cae06beeae04bb98987ece8bc0e"
+    "thinkcentre/records/full-install-result.json": "ef30189306ea74743ee8895efb9c8eab7282f6e87ec613a33e26df97a4c93d8f",
+    "thinkcentre/records/final-review.json": "f7478ede62ece1d34ea8bb02160298dcade1e5a4b04a4ea6553d3ae3f3b4f21d",
+    "thinkcentre/uefi-test/after-installed.json": "e4e6860c05e9f5297d41d96178c21a324def1cae06beeae04bb98987ece8bc0e"
   },
   "evidence_archive": "bitcoin-core-node-v0.1.0-rc.5-recipe-and-validation.tar.gz",
   "not_established": [

@@ -40,7 +40,7 @@
     "applied_source_sha256": "2e66c088eaba944079be6c26a0c3658441894f098a74a15c478faa36c67d3434",
     "shared_template_sha256": "8aa06c0b39d5334d51046783dd217518ba353b6ea0243df3dc0bf2584c4b56bb",
     "applied_partition_cpp_sha256": "2dbeb639195713a27f733b4ab17eed2301be04c6de67eff8fa2ade971aff3a71",
-    "substitution_note": "The applied native source matches the shared template after the existing Node substitutions: CORE_PRODUCT_NODE to true, core-vault-installer to core-node-installer, and Vault to Node."
+    "substitution_note": "The applied native source matches the shared template after the existing Node substitutions: CORE_PRODUCT_NODE to true, core-vault-installer to core-node-installer, and Bitcoin Core Vault root: to Bitcoin Core Node root:."
   },
   "recipe_archive": {
     "asset": "bitcoin-core-node-v0.1.0-rc.5-recipe-and-validation.tar.gz",
