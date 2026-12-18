@@ -2,22 +2,22 @@
 
 **Bitcoin Core Node v1.0.0** · [Download the ISO and matching source](https://github.com/btcpavao/bitcoin-core-node-releases/releases/tag/v1.0.0) · [Release notes and evidence](https://github.com/btcpavao/bitcoin-core-node-releases/blob/v1.0.0/docs/RELEASE-v1.0.0.md)
 
-**PGP signatures pending owner signing.** `v1.0.0` publishes the clean Build 10 ISO (`2,170,388,480 bytes`, `2.17 GB`) with matching tracked source, full Debian Calamares source (`3.3.14-1+corenode8luks2`), checksums, and build/test provenance. Detached signatures (`SHA256SUMS.asc` and `bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc`) will be added after the owner signs them and they are verified.
+**PGP signatures pending owner signing.** `v1.0.0` publishes the clean Build 11 ISO (`1,810,169,856 bytes`, `1.81 GB`) with matching tracked source, full Debian Calamares source (`3.3.14-1+corenode8luks2`), checksums, and build/test provenance. Detached signatures (`SHA256SUMS.asc` and `bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc`) will be added after the owner signs them and they are verified.
 
 An independently developed online Bitcoin Core Node environment for amd64 Intel/AMD computers, based on Debian GNU/Linux 13 (Trixie) and the official Bitcoin Core 32.1 binaries. Designed to pair with a separate offline signer such as [Bitcoin Core Vault](https://github.com/btcpavao/bitcoin-core-vault-releases).
 
 ## Current download
 
 - ISO: [bitcoin-core-node-v1.0.0-core32.1-amd64.iso](https://github.com/btcpavao/bitcoin-core-node-releases/releases/download/v1.0.0/bitcoin-core-node-v1.0.0-core32.1-amd64.iso).
-- Size: 2,170,388,480 bytes (2.17 GB).
-- SHA-256: `e4775da9f8c0e19cb4481a648c805473881efdd15131e8f2cbdc38a3cd2663c8`.
-- Source commit: `8832a4dbd71347d04f0d2e161758a95114b7c3a6`.
+- Size: 1,810,169,856 bytes (1.81 GB).
+- SHA-256: `b5e28200f0f14baa0f46e1f5aa1b2517d069f6f22fedb04cba496089eca946b1`.
+- Source commit: `af298f99be2b2a63178dab05a23d678e0920104b`.
 - Installer package: `calamares 3.3.14-1+corenode8luks2`.
 - Publisher fingerprint: `787A 2AAF B0D1 19CA 0522 B2A5 B9C9 9AF8 5788 96D0`.
 
 `v1.0.0` enables **LUKS2 full-disk encryption by default** (`argon2id`, `aes-xts-plain64` 512-bit) with single Plymouth unlock at boot, Settings **Disk Encryption** passphrase management, and a redesigned unencrypted Disk Encryption risk screen when opting out. It also introduces unified **Dark and Light themes** across the desktop and installer, a **card-first Node Guide UX** (`NODE-GUIDE.html`), unified Node backup/restore workflows, security guardrails, and an MIT License with scope-of-grant preamble for original Node-specific code.
 
-Build 10 was produced via a clean full Debian 13 (Trixie) debootstrap, `dpkg-buildpackage` native Calamares build, and `live-build` hybrid ISO assembly from commit `8832a4dbd71347d04f0d2e161758a95114b7c3a6` against pinned Debian snapshot `20261119T093000Z`.
+Build 11 was produced via a clean full Debian 13 (Trixie) debootstrap, `dpkg-buildpackage` native Calamares build, and `live-build` hybrid ISO assembly from commit `af298f99be2b2a63178dab05a23d678e0920104b` against pinned Debian snapshot `20261119T093000Z`.
 
 ## Check the download
 
@@ -67,7 +67,7 @@ The built-in Guide explains receiving with a Vault-exported watch-only wallet, o
 
 ## Scope and source
 
-The host unit test suite (`754` tests) passed on final commit `8832a4dbd71347d04f0d2e161758a95114b7c3a6`. Five full QEMU/KVM installation and runtime scenarios (UEFI encrypted default + passphrase rotation, Legacy BIOS encrypted whole-disk, UEFI unencrypted opt-out, UEFI advanced preserved ext4 + LUKS2 + Vault reserve, and guest runtime security/unified backup/Polkit) passed on Build 7 (`f137a92`) and were not re-run on Build 10. Physical T2 Macs, real APFS/macOS preservation, partition resize/move, Secure Boot, full mainnet synchronization and every hardware/adapter configuration are outside the demonstrated test scope. Apple Silicon/M-series Macs are not supported. The release does not establish an independent security audit.
+The host unit test suite (`755` tests) passed on final commit `af298f99be2b2a63178dab05a23d678e0920104b`, and Build 11 ISO ownership, boot-path, and hardware-package checks passed. Five full QEMU/KVM installation and runtime scenarios (UEFI encrypted default + passphrase rotation, Legacy BIOS encrypted whole-disk, UEFI unencrypted opt-out, UEFI advanced preserved ext4 + LUKS2 + Vault reserve, and guest runtime security/unified backup/Polkit) passed on Build 7 (`f137a92`) and were not re-run on Build 11. Physical T2 Macs, real APFS/macOS preservation, partition resize/move, Secure Boot, full mainnet synchronization and every hardware/adapter configuration are outside the demonstrated test scope. Apple Silicon/M-series Macs are not supported. The release does not establish an independent security audit.
 
 See [the release's exact evidence](https://github.com/btcpavao/bitcoin-core-node-releases/blob/v1.0.0/docs/RELEASE-v1.0.0.md), its attached source/provenance and [third-party notices](THIRD_PARTY_NOTICES.md). Upstream packages and their covered modifications retain their licenses; original Node-specific integration code is licensed under the MIT License with the scope-of-grant preamble in `LICENSE`.
 

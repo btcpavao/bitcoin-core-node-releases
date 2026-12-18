@@ -4,11 +4,11 @@
   "release_kind": "release",
   "artifact": {
     "filename": "bitcoin-core-node-v1.0.0-core32.1-amd64.iso",
-    "sha256": "e4775da9f8c0e19cb4481a648c805473881efdd15131e8f2cbdc38a3cd2663c8",
-    "bytes": 2170388480
+    "sha256": "b5e28200f0f14baa0f46e1f5aa1b2517d069f6f22fedb04cba496089eca946b1",
+    "bytes": 1810169856
   },
-  "built_on": "2026-12-17",
-  "build_method": "Clean full Debian 13 (Trixie) debootstrap + dpkg-buildpackage Calamares native build + live-build hybrid ISO via unshare/chroot builder (Build 10) from clean git commit.",
+  "built_on": "2026-12-18",
+  "build_method": "Clean full Debian 13 (Trixie) debootstrap + dpkg-buildpackage Calamares native build + live-build hybrid ISO via unshare/chroot builder (Build 11) from clean git commit.",
   "full_debian_package_rebuild": true,
   "platform": {
     "architecture": "amd64",
@@ -18,16 +18,16 @@
     "debian_snapshot": "https://snapshot.debian.org/archive/debian/20261119T093000Z"
   },
   "source_date_epoch": 1795080600,
-  "source_commit": "8832a4dbd71347d04f0d2e161758a95114b7c3a6",
+  "source_commit": "af298f99be2b2a63178dab05a23d678e0920104b",
   "source_archive": {
     "asset": "bitcoin-core-node-v1.0.0-source.tar.gz",
-    "bytes": 2262259,
-    "sha256": "4d7ba8e7aeeb7cfcc239bea4f7847761bd81ce4f02cd91cecc3e86c7a3850709"
+    "bytes": 2262795,
+    "sha256": "0c1dfcef2681965380699a74ab10eaf58c85459dd50d4710df69c55dd5e582cc"
   },
   "calamares_source_archive": {
     "asset": "calamares-3.3.14-1+corenode8luks2-source.tar.gz",
-    "bytes": 6404525,
-    "sha256": "d3af3c5fb64e5457bc333fa2251c3b1ac9b4b26e7f8dd3b58d4d40d133215614"
+    "bytes": 6417811,
+    "sha256": "079fb36b46c4992afdb999d02cd5a0b19f589cc28048c3f623248749683791df"
   },
   "package_manifest": {
     "asset": "filesystem.packages",
@@ -39,5 +39,5 @@
     "bytes": 74626,
     "sha256": "0822ab03f98ad89550cbaa5a709d7f1dc185db0a34f2234b69951342980dc69f"
   },
-  "reproducibility": "Single clean Build 10 performed from commit 8832a4dbd71347d04f0d2e161758a95114b7c3a6 against pinned Debian snapshot 20261119T093000Z; duplicate remote snapshot rebuild comparison skipped locally to conserve bandwidth."
+  "reproducibility": "Single clean Build 11 performed from commit af298f99be2b2a63178dab05a23d678e0920104b against pinned Debian snapshot 20261119T093000Z; duplicate remote snapshot rebuild comparison skipped locally to conserve bandwidth."
 }

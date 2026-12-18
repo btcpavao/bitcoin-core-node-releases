@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "release": "v1.0.0",
-  "source_commit": "8832a4dbd71347d04f0d2e161758a95114b7c3a6",
+  "source_commit": "af298f99be2b2a63178dab05a23d678e0920104b",
   "artifact": {
     "filename": "bitcoin-core-node-v1.0.0-core32.1-amd64.iso",
-    "sha256": "e4775da9f8c0e19cb4481a648c805473881efdd15131e8f2cbdc38a3cd2663c8",
-    "bytes": 2170388480
+    "sha256": "b5e28200f0f14baa0f46e1f5aa1b2517d069f6f22fedb04cba496089eca946b1",
+    "bytes": 1810169856
   },
   "result": "PASS_WITH_EXPLICIT_SCOPE",
   "host_verification": {
     "unittest": {
       "command": "QT_QPA_PLATFORM=offscreen python3 -m unittest discover -s tests -p 'test_*.py'",
-      "tested_source_commit": "8832a4dbd71347d04f0d2e161758a95114b7c3a6",
+      "tested_source_commit": "af298f99be2b2a63178dab05a23d678e0920104b",
       "qt_platform": "offscreen",
-      "ran": 754,
+      "ran": 755,
       "failures": 0,
       "errors": 0,
       "skipped": 20
@@ -48,7 +48,7 @@
     },
     "lint_and_guide_check": {
       "result": "PASS",
-      "tested_source_commit": "8832a4dbd71347d04f0d2e161758a95114b7c3a6",
+      "tested_source_commit": "af298f99be2b2a63178dab05a23d678e0920104b",
       "checks": ["bash -n build-iso.sh", "sh -n prepare-image.sh", "python3 tools/generate-guide.py --check"]
     }
   },
@@ -56,7 +56,7 @@
     "tested_on_build": "Build 7",
     "tested_source_commit": "f137a92868abc7d441e2a2da3a7a563c99868840",
     "tested_iso_sha256": "ad2ed2bac0ac3466ce597531a567c3cde91239f835862e530656a048525c9e44",
-    "note": "All five KVM installation and runtime scenarios passed on Build 7 (commit f137a92). Commits 93b9b7a, 230001a, and 8832a4d (unified Dark/Light themes, Display Settings/taskbar path fixes, redesigned Disk Encryption risk screen and card-first Node Guide UX) were built cleanly into Build 10 (e4775da9...) and verified with the host unit test suite; the 5 KVM VM scenarios were not re-run on Build 10.",
+    "note": "All five KVM installation and runtime scenarios passed on Build 7 (commit f137a92). Commits 93b9b7a, 230001a, 8832a4d, and af298f9 (unified Dark/Light themes, Display Settings/taskbar path fixes, redesigned Disk Encryption risk screen, card-first Node Guide UX, and removing duplicate unreferenced live boot files) were built cleanly into Build 11 (b5e28200...) and verified with the host unit test suite and ISO boot/ownership/hardware checks; the 5 KVM VM scenarios were not re-run on Build 11.",
     "host": "ThinkCentre; Debian 13 amd64; QEMU/KVM, -m 2048, -smp 2, -nic none",
     "scenario_1_uefi_encrypted_default": {
       "result": "PASS",

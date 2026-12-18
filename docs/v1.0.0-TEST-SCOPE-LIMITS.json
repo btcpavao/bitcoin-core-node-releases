@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "release": "v1.0.0",
-  "iso_sha256": "e4775da9f8c0e19cb4481a648c805473881efdd15131e8f2cbdc38a3cd2663c8",
-  "source_commit": "8832a4dbd71347d04f0d2e161758a95114b7c3a6",
+  "iso_sha256": "b5e28200f0f14baa0f46e1f5aa1b2517d069f6f22fedb04cba496089eca946b1",
+  "source_commit": "af298f99be2b2a63178dab05a23d678e0920104b",
   "physical_t2_mac_tested": false,
   "real_apfs_macos_preservation_tested": false,
   "partition_resize_or_move_tested": false,
@@ -12,13 +12,13 @@
   "kvm_vm_suite_tested_on_build": "Build 7",
   "kvm_vm_suite_base_commit": "f137a92868abc7d441e2a2da3a7a563c99868840",
   "kvm_vm_suite_base_iso_sha256": "ad2ed2bac0ac3466ce597531a567c3cde91239f835862e530656a048525c9e44",
-  "kvm_vm_suite_re_run_on_build_10": false,
+  "kvm_vm_suite_re_run_on_build_11": false,
   "exact_v100_uefi_encrypted_default_and_rotation_tested": true,
   "exact_v100_bios_encrypted_install_tested": true,
   "exact_v100_uefi_unencrypted_opt_out_tested": true,
   "exact_v100_uefi_advanced_preserved_ext4_luks2_vault_reserve_tested": true,
   "exact_v100_guest_runtime_security_unified_backup_and_polkit_tested": true,
   "network_acceptance_netns_tested": true,
-  "reproducibility_note": "Single clean Build 10 performed from commit 8832a4dbd71347d04f0d2e161758a95114b7c3a6 against pinned Debian snapshot 20261119T093000Z; duplicate remote snapshot rebuild comparison skipped locally to conserve bandwidth.",
+  "reproducibility_note": "Single clean Build 11 performed from commit af298f99be2b2a63178dab05a23d678e0920104b against pinned Debian snapshot 20261119T093000Z; duplicate remote snapshot rebuild comparison skipped locally to conserve bandwidth.",
   "pgp_signing_status": "pending owner PGP signing of SHA256SUMS.asc and bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc"
 }
