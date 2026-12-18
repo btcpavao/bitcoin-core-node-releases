@@ -2,7 +2,7 @@
 
 Release · Debian 13 · Bitcoin Core 32.1 · amd64
 
-**PGP signatures are pending owner signing.** `SHA256SUMS` records the exact release files. Detached OpenPGP signatures (`SHA256SUMS.asc` and `bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc`) will be added after owner signing and verification.
+**PGP signatures are published and verified.** The publisher signed the frozen `SHA256SUMS` manifest and the exact ISO on 18 December 2026. Both detached signatures (`SHA256SUMS.asc` and `bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc`) were verified in an isolated public-only keyring against fingerprint `787A 2AAF B0D1 19CA 0522 B2A5 B9C9 9AF8 5788 96D0`.
 
 ## What is new in v1.0.0
 
@@ -23,17 +23,9 @@ Download: [bitcoin-core-node-v1.0.0-core32.1-amd64.iso](https://github.com/btcpa
 
 ## Verification and PGP status
 
-**Owner signing is pending.** `SHA256SUMS.asc` and `bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc` will be added after owner signing and verification. Until then, comparing checksums establishes agreement with the published manifest, without OpenPGP authentication.
+**PGP signatures are published and verified.** Download `SHA256SUMS`, `SHA256SUMS.asc`, and `btcpavao-pgp.asc` from this release beside the ISO, confirm the full publisher fingerprint independently, and verify both the manifest signature and your download:
 
 Expected publisher fingerprint: `787A 2AAF B0D1 19CA 0522 B2A5 B9C9 9AF8 5788 96D0`.
-
-Download `SHA256SUMS` beside the ISO and run:
-
-```sh
-sha256sum --check --ignore-missing SHA256SUMS
-```
-
-After the signatures are published and the fingerprint has been confirmed independently, download `SHA256SUMS.asc` and `btcpavao-pgp.asc` from this release and run:
 
 ```sh
 gpg --import btcpavao-pgp.asc
@@ -42,7 +34,7 @@ gpg --verify SHA256SUMS.asc SHA256SUMS
 sha256sum --check --ignore-missing SHA256SUMS
 ```
 
-The planned separate ISO signature is `bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc`. It is verified with:
+You can also verify the detached signature directly on the ISO (`bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc`):
 
 ```sh
 gpg --verify bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc bitcoin-core-node-v1.0.0-core32.1-amd64.iso
@@ -69,6 +61,6 @@ gpg --verify bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc bitcoin-core-node-v
 | `SOURCE-COMMIT.txt`, `SOURCE-PROVENANCE.json`, `BUILD-INFO.json` | Source commit, provenance, and clean Build 11 records |
 | `ACCEPTANCE.json`, `TEST-SCOPE-LIMITS.json` | Exact host/VM test records and explicit scope limits |
 | `filesystem.packages`, `NODE-GUIDE.html`, `THIRD_PARTY_NOTICES.md` | Package inventory, bundled Node Guide HTML, and license notices |
-| `btcpavao-pgp.asc`, `SHA256SUMS` | Publisher public key and release SHA-256 manifest |
+| `btcpavao-pgp.asc`, `SHA256SUMS`, `SHA256SUMS.asc`, `bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc` | Publisher public key, SHA-256 manifest, and verified detached OpenPGP signatures |
 
 Download page: https://btcpavao.com/bitcoin-core/debian-images/

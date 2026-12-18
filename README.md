@@ -2,7 +2,7 @@
 
 **Bitcoin Core Node v1.0.0** · [Download the ISO and matching source](https://github.com/btcpavao/bitcoin-core-node-releases/releases/tag/v1.0.0) · [Release notes and evidence](https://github.com/btcpavao/bitcoin-core-node-releases/blob/v1.0.0/docs/RELEASE-v1.0.0.md)
 
-**PGP signatures pending owner signing.** `v1.0.0` publishes the clean Build 11 ISO (`1,810,169,856 bytes`, `1.81 GB`) with matching tracked source, full Debian Calamares source (`3.3.14-1+corenode8luks2`), checksums, and build/test provenance. Detached signatures (`SHA256SUMS.asc` and `bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc`) will be added after the owner signs them and they are verified.
+**PGP signed and verified.** `v1.0.0` publishes the clean Build 11 ISO (`1,810,169,856 bytes`, `1.81 GB`) with matching tracked source, full Debian Calamares source (`3.3.14-1+corenode8luks2`), checksums, build/test provenance, and verified detached OpenPGP signatures (`SHA256SUMS.asc` and `bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc`).
 
 An independently developed online Bitcoin Core Node environment for amd64 Intel/AMD computers, based on Debian GNU/Linux 13 (Trixie) and the official Bitcoin Core 32.1 binaries. Designed to pair with a separate offline signer such as [Bitcoin Core Vault](https://github.com/btcpavao/bitcoin-core-vault-releases).
 
@@ -21,9 +21,7 @@ Build 11 was produced via a clean full Debian 13 (Trixie) debootstrap, `dpkg-bui
 
 ## Check the download
 
-Download the ISO and `SHA256SUMS` from the [same release](https://github.com/btcpavao/bitcoin-core-node-releases/releases/tag/v1.0.0), then run `sha256sum --check --ignore-missing SHA256SUMS` in their directory. While signatures are pending, this compares file integrity with the published manifest; it does not provide OpenPGP authentication.
-
-Once signatures are published, download `SHA256SUMS.asc` and `btcpavao-pgp.asc`, confirm the full publisher fingerprint independently, verify the detached manifest signature, then check the files. The [release notes](https://github.com/btcpavao/bitcoin-core-node-releases/blob/v1.0.0/docs/RELEASE-v1.0.0.md#verification-and-pgp-status) include the commands. A separate detached ISO signature (`bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc`) is also planned.
+Download the ISO, `SHA256SUMS`, `SHA256SUMS.asc`, and `btcpavao-pgp.asc` from the [same release](https://github.com/btcpavao/bitcoin-core-node-releases/releases/tag/v1.0.0). Confirm the full publisher fingerprint (`787A 2AAF B0D1 19CA 0522 B2A5 B9C9 9AF8 5788 96D0`) independently, verify `SHA256SUMS.asc` against `SHA256SUMS` with GnuPG, and then run `sha256sum --check --ignore-missing SHA256SUMS` in their directory. The [release notes](https://github.com/btcpavao/bitcoin-core-node-releases/blob/v1.0.0/docs/RELEASE-v1.0.0.md#verification-and-pgp-status) include the exact commands, including verification for the separate detached ISO signature (`bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc`).
 
 The release includes `bitcoin-core-node-v1.0.0-source.tar.gz`, `SOURCE-COMMIT.txt`, `SOURCE-PROVENANCE.json`, `BUILD-INFO.json`, `ACCEPTANCE.json`, `TEST-SCOPE-LIMITS.json`, and `calamares-3.3.14-1+corenode8luks2-source.tar.gz`. An independent byte-identical rebuild of `v1.0.0` has not yet been demonstrated.
 
