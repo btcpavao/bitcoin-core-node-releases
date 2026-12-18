@@ -1,33 +1,31 @@
 # Bitcoin Core Node — Debian image releases
 
-**Bitcoin Core Node v0.1.0-rc.5** · [Download the approved ISO and matching source](https://github.com/btcpavao/bitcoin-core-node-releases/releases/tag/v0.1.0-rc.5) · [Release notes and evidence](https://github.com/btcpavao/bitcoin-core-node-releases/blob/v0.1.0-rc.5/docs/RELEASE-v0.1.0-rc.5.md)
+**Bitcoin Core Node v1.0.0** · [Download the ISO and matching source](https://github.com/btcpavao/bitcoin-core-node-releases/releases/tag/v1.0.0) · [Release notes and evidence](https://github.com/btcpavao/bitcoin-core-node-releases/blob/v1.0.0/docs/RELEASE-v1.0.0.md)
 
-**Release candidate; PGP signatures pending owner signing.** RC5 publishes the exact tested installer-focus correction with checksums, matching source and build/test provenance. The checksum manifest and ISO signatures will be added after the owner signs them and they are verified. The earlier [signed RC4 release](https://github.com/btcpavao/bitcoin-core-node-releases/releases/tag/v0.1.0-rc.4) remains available.
+**PGP signatures pending owner signing.** `v1.0.0` publishes the clean Build 10 ISO (`2,170,388,480 bytes`, `2.17 GB`) with matching tracked source, full Debian Calamares source (`3.3.14-1+corenode8luks2`), checksums, and build/test provenance. Detached signatures (`SHA256SUMS.asc` and `bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc`) will be added after the owner signs them and they are verified.
 
-An independently developed online Bitcoin Core Node environment for amd64 Intel/AMD computers, based on Debian GNU/Linux 13 and the official Bitcoin Core 32.1 binaries. Designed to pair with a separate offline signer such as [Bitcoin Core Vault](https://github.com/btcpavao/bitcoin-core-vault-releases).
+An independently developed online Bitcoin Core Node environment for amd64 Intel/AMD computers, based on Debian GNU/Linux 13 (Trixie) and the official Bitcoin Core 32.1 binaries. Designed to pair with a separate offline signer such as [Bitcoin Core Vault](https://github.com/btcpavao/bitcoin-core-vault-releases).
 
 ## Current download
 
-- ISO: [bitcoin-core-node-v0.1.0-rc.5-core32.1-amd64.iso](https://github.com/btcpavao/bitcoin-core-node-releases/releases/download/v0.1.0-rc.5/bitcoin-core-node-v0.1.0-rc.5-core32.1-amd64.iso).
-- Size: 1,800,142,848 bytes (1.80 GB).
-- SHA-256: `57986619b80e490311e770a23fe761f8193f41fafc2a8f875620c2b826804f58`.
+- ISO: [bitcoin-core-node-v1.0.0-core32.1-amd64.iso](https://github.com/btcpavao/bitcoin-core-node-releases/releases/download/v1.0.0/bitcoin-core-node-v1.0.0-core32.1-amd64.iso).
+- Size: 2,170,388,480 bytes (2.17 GB).
+- SHA-256: `e4775da9f8c0e19cb4481a648c805473881efdd15131e8f2cbdc38a3cd2663c8`.
+- Source commit: `8832a4dbd71347d04f0d2e161758a95114b7c3a6`.
+- Installer package: `calamares 3.3.14-1+corenode8luks2`.
 - Publisher fingerprint: `787A 2AAF B0D1 19CA 0522 B2A5 B9C9 9AF8 5788 96D0`.
 
-The installer now keeps the selected partition and returns keyboard focus to the partition list after Edit. In a reproduction on the previous image, Edit → Format → OK could move focus to Erase selected disk, and a subsequent Space opened its separate whole-disk warning. That interaction is corrected; deliberate whole-disk erasure still requires its explicit action and confirmation. The original tester's exact key sequence was not established.
+`v1.0.0` enables **LUKS2 full-disk encryption by default** (`argon2id`, `aes-xts-plain64` 512-bit) with single Plymouth unlock at boot, Settings **Disk Encryption** passphrase management, and a redesigned unencrypted Disk Encryption risk screen when opting out. It also introduces unified **Dark and Light themes** across the desktop and installer, a **card-first Node Guide UX** (`NODE-GUIDE.html`), unified Node backup/restore workflows, security guardrails, and an MIT License with scope-of-grant preamble for original Node-specific code.
 
-Advanced partitioning can install into an existing selected partition or suitable unallocated space. It does not shrink or move existing partitions. Review shows the planned operations before installation. The full-disk installation option erases the selected disk.
-
-These exact ISO bytes completed an Advanced UEFI installation in a disposable QEMU/KVM VM on ThinkCentre on 30 November 2026. The installed system then booted with the ISO detached. A separate ext4 data partition retained its complete partition hash and all three test files, and the existing EFI partition was reused. Physical T2 Mac and real APFS/macOS preservation remain untested in this release's new validation.
-
-The ISO was promoted without rebuilding. Its embedded build ID remains `20261129T163418Z-focusfix-test1`; the public RC5 filename and release records describe the promotion. [The release evidence](https://github.com/btcpavao/bitcoin-core-node-releases/blob/v0.1.0-rc.5/docs/RELEASE-v0.1.0-rc.5.md#source-and-evidence) separates the original build, dated test results and frozen release source.
+Build 10 was produced via a clean full Debian 13 (Trixie) debootstrap, `dpkg-buildpackage` native Calamares build, and `live-build` hybrid ISO assembly from commit `8832a4dbd71347d04f0d2e161758a95114b7c3a6` against pinned Debian snapshot `20261119T093000Z`.
 
 ## Check the download
 
-Download the ISO and `SHA256SUMS` from the [same release](https://github.com/btcpavao/bitcoin-core-node-releases/releases/tag/v0.1.0-rc.5), then run `sha256sum --check --ignore-missing SHA256SUMS` in their directory. While signatures are pending, this compares file integrity with the published manifest; it does not provide OpenPGP authentication.
+Download the ISO and `SHA256SUMS` from the [same release](https://github.com/btcpavao/bitcoin-core-node-releases/releases/tag/v1.0.0), then run `sha256sum --check --ignore-missing SHA256SUMS` in their directory. While signatures are pending, this compares file integrity with the published manifest; it does not provide OpenPGP authentication.
 
-Once signatures are published, download `SHA256SUMS.asc` and `btcpavao-pgp.asc`, confirm the full publisher fingerprint independently, verify the detached manifest signature, then check the files. The [release notes](https://github.com/btcpavao/bitcoin-core-node-releases/blob/v0.1.0-rc.5/docs/RELEASE-v0.1.0-rc.5.md#verification-and-pgp-status) include the commands. A separate detached ISO signature is also planned.
+Once signatures are published, download `SHA256SUMS.asc` and `btcpavao-pgp.asc`, confirm the full publisher fingerprint independently, verify the detached manifest signature, then check the files. The [release notes](https://github.com/btcpavao/bitcoin-core-node-releases/blob/v1.0.0/docs/RELEASE-v1.0.0.md#verification-and-pgp-status) include the commands. A separate detached ISO signature (`bitcoin-core-node-v1.0.0-core32.1-amd64.iso.asc`) is also planned.
 
-The release includes `bitcoin-core-node-v0.1.0-rc.5-source.tar.gz`, `SOURCE-COMMIT.txt`, `SOURCE-PROVENANCE.json`, `bitcoin-core-node-v0.1.0-rc.5-recipe-and-validation.tar.gz` and `calamares-3.3.14-1+corenode7focusfix1-source.tar.gz`. They retain the source changes, actual derivation scripts, native build records and VM evidence. An independent byte-identical rebuild of RC5 has not been demonstrated.
+The release includes `bitcoin-core-node-v1.0.0-source.tar.gz`, `SOURCE-COMMIT.txt`, `SOURCE-PROVENANCE.json`, `BUILD-INFO.json`, `ACCEPTANCE.json`, `TEST-SCOPE-LIMITS.json`, and `calamares-3.3.14-1+corenode8luks2-source.tar.gz`. An independent byte-identical rebuild of `v1.0.0` has not yet been demonstrated.
 
 ## Historical RC3 reproducibility
 
@@ -59,20 +57,18 @@ Network, devices, backups, optional login password and software updates.
 
 Built-in guidance for validation, watch-only wallets and PSBT workflows.
 
-[Capture details](docs/screenshots/CAPTURE.json) · [Website gallery](https://btcpavao.com/en/bitcoin-core/debian-images/#online-node)
+[Capture details](docs/screenshots/CAPTURE.json) · [Website gallery](https://btcpavao.com/bitcoin-core/debian-images/#online-node)
 
 ## What it does
 
-The installed Node maintains a persistent blockchain, wallet data and configuration. Home includes Bitcoin Core, Wallets, Private Workspace, encryption/decryption tools, KeePassXC, Files, Editor and Node Guide. Backup and Restore is available in Settings. Use the RAM-only Private Workspace for temporary sensitive files and PSBT transfer; a separate PSBT Transfer Folder is no longer created.
+The installed Node maintains a persistent blockchain, wallet data and configuration. Home includes Bitcoin Core, Wallets, Private Workspace, encryption/decryption tools, KeePassXC, Files, Editor and Node Guide. Backup and Restore is available in Settings. Use the RAM-only Private Workspace for temporary sensitive files and PSBT transfer.
 
-The built-in Guide explains receiving with a Vault-exported watch-only wallet, offline PSBT signing, pruning, device privacy and recovery. Backup categories include blockchain/chainstate, wallet backups, portable Core configuration and supported Node settings. Keep signing keys on the separate offline signer.
-
-Backup exports complete after copying and flushing without a second read-back pass; restore-time validation remains enabled. An optional desktop login password does not encrypt the disk. Installation writes to the selected target according to the confirmed plan. Private Workspace is temporary; ordinary Node blockchain and configuration data persist.
+The built-in Guide explains receiving with a Vault-exported watch-only wallet, offline PSBT signing, pruning, device privacy and recovery. Backup categories include blockchain/chainstate, wallet backups, portable Core configuration, supported Node settings, and unified Node bundles. Keep signing keys on the separate offline signer.
 
 ## Scope and source
 
-The current release is an owner-approved test candidate. The new full installation acceptance covers the recorded UEFI VM with ext4 data preservation. Physical T2 Macs, real APFS/macOS preservation, Secure Boot, a fresh BIOS installation, networking, full mainnet synchronization and every hardware/adapter configuration are outside this new acceptance. Apple Silicon/M-series Macs are not supported. The release does not establish an independent security audit.
+The host unit test suite (`754` tests) passed on final commit `8832a4dbd71347d04f0d2e161758a95114b7c3a6`. Five full QEMU/KVM installation and runtime scenarios (UEFI encrypted default + passphrase rotation, Legacy BIOS encrypted whole-disk, UEFI unencrypted opt-out, UEFI advanced preserved ext4 + LUKS2 + Vault reserve, and guest runtime security/unified backup/Polkit) passed on Build 7 (`f137a92`) and were not re-run on Build 10. Physical T2 Macs, real APFS/macOS preservation, partition resize/move, Secure Boot, full mainnet synchronization and every hardware/adapter configuration are outside the demonstrated test scope. Apple Silicon/M-series Macs are not supported. The release does not establish an independent security audit.
 
-See [the release's exact evidence](https://github.com/btcpavao/bitcoin-core-node-releases/blob/v0.1.0-rc.5/docs/RELEASE-v0.1.0-rc.5.md), its attached source/provenance and [third-party notices](https://github.com/btcpavao/bitcoin-core-node-releases/blob/v0.1.0-rc.5/THIRD_PARTY_NOTICES.md). Upstream packages and their covered modifications retain their licenses. A separate blanket license has not been specified for all remaining project-local code.
+See [the release's exact evidence](https://github.com/btcpavao/bitcoin-core-node-releases/blob/v1.0.0/docs/RELEASE-v1.0.0.md), its attached source/provenance and [third-party notices](THIRD_PARTY_NOTICES.md). Upstream packages and their covered modifications retain their licenses; original Node-specific integration code is licensed under the MIT License with the scope-of-grant preamble in `LICENSE`.
 
-Website download guide: https://btcpavao.com/en/bitcoin-core/debian-images/
+Website download guide: https://btcpavao.com/bitcoin-core/debian-images/

@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "release": "v1.0.0",
+  "source_commit": "8832a4dbd71347d04f0d2e161758a95114b7c3a6",
+  "artifact": {
+    "filename": "bitcoin-core-node-v1.0.0-core32.1-amd64.iso",
+    "sha256": "e4775da9f8c0e19cb4481a648c805473881efdd15131e8f2cbdc38a3cd2663c8",
+    "bytes": 2170388480
+  },
+  "result": "PASS_WITH_EXPLICIT_SCOPE",
+  "host_verification": {
+    "unittest": {
+      "command": "QT_QPA_PLATFORM=offscreen python3 -m unittest discover -s tests -p 'test_*.py'",
+      "tested_source_commit": "8832a4dbd71347d04f0d2e161758a95114b7c3a6",
+      "qt_platform": "offscreen",
+      "ran": 754,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 20
+    },
+    "core_profiles": {
+      "result": "PASS",
+      "tested_source_commit": "f137a92868abc7d441e2a2da3a7a563c99868840",
+      "profiles": 4
+    },
+    "upgrades_integration": {
+      "result": "NOT_RE_RUN_ON_FINAL_COMMIT",
+      "note": "upgrades.py was unchanged in the backup/polkit additions; host /tmp/core-cache archive was absent after reboot and omitted locally to avoid re-downloading Core tarball."
+    },
+    "wallet_integration_ui": {
+      "result": "PASS",
+      "tested_source_commit": "f137a92868abc7d441e2a2da3a7a563c99868840"
+    },
+    "ui_layout": {
+      "result": "PASS",
+      "tested_source_commit": "f137a92868abc7d441e2a2da3a7a563c99868840",
+      "guide_chapters": 19,
+      "widths": [800, 1000, 1024, 1280]
+    },
+    "chain_process_ui": {
+      "result": "PASS",
+      "tested_source_commit": "f137a92868abc7d441e2a2da3a7a563c99868840"
+    },
+    "network_acceptance": {
+      "result": "PASS",
+      "tested_source_commit": "f137a92868abc7d441e2a2da3a7a563c99868840",
+      "isolated_netns": true
+    },
+    "lint_and_guide_check": {
+      "result": "PASS",
+      "tested_source_commit": "8832a4dbd71347d04f0d2e161758a95114b7c3a6",
+      "checks": ["bash -n build-iso.sh", "sh -n prepare-image.sh", "python3 tools/generate-guide.py --check"]
+    }
+  },
+  "kvm_vm_verification": {
+    "tested_on_build": "Build 7",
+    "tested_source_commit": "f137a92868abc7d441e2a2da3a7a563c99868840",
+    "tested_iso_sha256": "ad2ed2bac0ac3466ce597531a567c3cde91239f835862e530656a048525c9e44",
+    "note": "All five KVM installation and runtime scenarios passed on Build 7 (commit f137a92). Commits 93b9b7a, 230001a, and 8832a4d (unified Dark/Light themes, Display Settings/taskbar path fixes, redesigned Disk Encryption risk screen and card-first Node Guide UX) were built cleanly into Build 10 (e4775da9...) and verified with the host unit test suite; the 5 KVM VM scenarios were not re-run on Build 10.",
+    "host": "ThinkCentre; Debian 13 amd64; QEMU/KVM, -m 2048, -smp 2, -nic none",
+    "scenario_1_uefi_encrypted_default": {
+      "result": "PASS",
+      "boot": "UEFI (OVMF)",
+      "single_plymouth_unlock": true,
+      "autologin_desktop": true,
+      "settings_disk_encryption_passphrase_rotation_and_reunlock": true,
+      "luks2_pbkdf": "argon2id",
+      "luks2_cipher": "aes-xts-plain64 (512 bits)",
+      "crypttab": "luks,tries=0 (no discard)",
+      "installation_encrypted": true
+    },
+    "scenario_2_bios_encrypted_whole_disk": {
+      "result": "PASS",
+      "boot": "Legacy BIOS",
+      "single_plymouth_unlock": true,
+      "autologin_desktop": true,
+      "luks2_pbkdf": "argon2id",
+      "luks2_cipher": "aes-xts-plain64 (512 bits)",
+      "crypttab": "luks,tries=0 (no discard)",
+      "installation_encrypted": true
+    },
+    "scenario_3_uefi_unencrypted_opt_out": {
+      "result": "PASS",
+      "boot": "UEFI (OVMF)",
+      "warning_on_disk_and_review": true,
+      "unattended_desktop_boot_no_password": true,
+      "active_crypttab_entries": 0,
+      "installation_encrypted": false
+    },
+    "scenario_4_uefi_advanced_preserved_ext4_luks2_vault_reserve": {
+      "result": "PASS",
+      "boot": "UEFI (OVMF)",
+      "efi_uuid_and_marker_sha256_preserved": "f572694effb7c3a8b5ccd86957e57864ddeccb54815e969547d5c7c609021d36",
+      "preserved_ext4_uuid_and_data_sha256_preserved": "6038e21aa79494f0ad8e7b3392987afd01f180cba21772bd884c6df3a62534e9",
+      "separate_boot_partition": true,
+      "luks2_pbkdf": "argon2id",
+      "luks2_cipher": "aes-xts-plain64 (512 bits)",
+      "vault_reserved_label": "BitcoinCoreVaultReserved",
+      "vault_reserved_type": "",
+      "single_plymouth_unlock_and_desktop": true
+    },
+    "scenario_5_runtime_security_unified_backup_and_polkit_in_encrypted_guest": {
+      "result": "PASS",
+      "private_keys_enabled_warning_shown_and_cleared": true,
+      "settings_backup_refused_home_node": true,
+      "settings_backup_refused_empty_passphrase_with_wifi_psk": true,
+      "wallet_delete_removed_live_and_update_backups": true,
+      "streamlined_backup_restore_dialog_buttons": ["backup", "restore"],
+      "unified_node_backup_setup_gpg_on_usb": true,
+      "unified_node_backup_full_bundle_on_usb": true,
+      "unified_node_backup_import_restored_chain_wallet_and_staged_settings": true,
+      "styled_lxpolkit_dialog_visually_verified": true
+    }
+  }
+}

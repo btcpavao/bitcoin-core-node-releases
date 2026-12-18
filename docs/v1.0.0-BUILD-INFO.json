@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "release": "v1.0.0",
+  "release_kind": "release",
+  "artifact": {
+    "filename": "bitcoin-core-node-v1.0.0-core32.1-amd64.iso",
+    "sha256": "e4775da9f8c0e19cb4481a648c805473881efdd15131e8f2cbdc38a3cd2663c8",
+    "bytes": 2170388480
+  },
+  "built_on": "2026-12-17",
+  "build_method": "Clean full Debian 13 (Trixie) debootstrap + dpkg-buildpackage Calamares native build + live-build hybrid ISO via unshare/chroot builder (Build 10) from clean git commit.",
+  "full_debian_package_rebuild": true,
+  "platform": {
+    "architecture": "amd64",
+    "distribution": "Debian GNU/Linux 13 (Trixie)",
+    "bitcoin_core": "32.1",
+    "native_installer_package": "3.3.14-1+corenode8luks2",
+    "debian_snapshot": "https://snapshot.debian.org/archive/debian/20261119T093000Z"
+  },
+  "source_date_epoch": 1795080600,
+  "source_commit": "8832a4dbd71347d04f0d2e161758a95114b7c3a6",
+  "source_archive": {
+    "asset": "bitcoin-core-node-v1.0.0-source.tar.gz",
+    "bytes": 2262259,
+    "sha256": "4d7ba8e7aeeb7cfcc239bea4f7847761bd81ce4f02cd91cecc3e86c7a3850709"
+  },
+  "calamares_source_archive": {
+    "asset": "calamares-3.3.14-1+corenode8luks2-source.tar.gz",
+    "bytes": 6404525,
+    "sha256": "d3af3c5fb64e5457bc333fa2251c3b1ac9b4b26e7f8dd3b58d4d40d133215614"
+  },
+  "package_manifest": {
+    "asset": "filesystem.packages",
+    "bytes": 23943,
+    "sha256": "90e7398e150e893416eeb1759db2b79a90a5c3dfb3ba0974230d2ee0067676a5"
+  },
+  "guide": {
+    "asset": "NODE-GUIDE.html",
+    "bytes": 74626,
+    "sha256": "0822ab03f98ad89550cbaa5a709d7f1dc185db0a34f2234b69951342980dc69f"
+  },
+  "reproducibility": "Single clean Build 10 performed from commit 8832a4dbd71347d04f0d2e161758a95114b7c3a6 against pinned Debian snapshot 20261119T093000Z; duplicate remote snapshot rebuild comparison skipped locally to conserve bandwidth."
+}

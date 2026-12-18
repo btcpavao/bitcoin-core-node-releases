@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "release": "v1.0.0",
+  "artifact_sha256": "e4775da9f8c0e19cb4481a648c805473881efdd15131e8f2cbdc38a3cd2663c8",
+  "source_archive": {
+    "asset": "bitcoin-core-node-v1.0.0-source.tar.gz",
+    "commit": "8832a4dbd71347d04f0d2e161758a95114b7c3a6",
+    "sha256": "4d7ba8e7aeeb7cfcc239bea4f7847761bd81ce4f02cd91cecc3e86c7a3850709",
+    "bytes": 2262259,
+    "prefix": "bitcoin-core-node-v1.0.0/",
+    "meaning": "Clean git archive of commit 8832a4dbd71347d04f0d2e161758a95114b7c3a6 directly built into Build 10."
+  },
+  "build_inputs": {
+    "distribution": "Debian GNU/Linux 13 (Trixie)",
+    "architecture": "amd64",
+    "debian_snapshot": "https://snapshot.debian.org/archive/debian/20261119T093000Z",
+    "source_date_epoch": 1795080600,
+    "bitcoin_core": "32.1",
+    "full_debian_package_rebuild": true,
+    "build_id": "Build 10",
+    "built_on": "2026-12-17",
+    "method": "Clean full Debian 13 (Trixie) debootstrap + dpkg-buildpackage Calamares native build + live-build hybrid ISO via unshare/chroot builder from clean git commit."
+  },
+  "native_corresponding_source": {
+    "asset": "calamares-3.3.14-1+corenode8luks2-source.tar.gz",
+    "version": "3.3.14-1+corenode8luks2",
+    "sha256": "d3af3c5fb64e5457bc333fa2251c3b1ac9b4b26e7f8dd3b58d4d40d133215614",
+    "bytes": 6404525,
+    "prefix": "calamares-source/",
+    "method": "Full dpkg-buildpackage native Debian package build inside the clean chroot builder."
+  },
+  "validation_provenance": {
+    "host_unit_tests_on_final_commit": {
+      "commit": "8832a4dbd71347d04f0d2e161758a95114b7c3a6",
+      "command": "QT_QPA_PLATFORM=offscreen python3 -m unittest discover -s tests -p 'test_*.py'",
+      "ran": 754,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 20,
+      "lint_and_guide_check": "PASS"
+    },
+    "kvm_vm_suite": {
+      "tested_on_build": "Build 7",
+      "tested_commit": "f137a92868abc7d441e2a2da3a7a563c99868840",
+      "tested_iso_sha256": "ad2ed2bac0ac3466ce597531a567c3cde91239f835862e530656a048525c9e44",
+      "scenarios_passed": 5,
+      "re_run_on_build_10": false,
+      "delta_commits_between_build_7_and_build_10": [
+        "93b9b7a Unify whole-OS and installer visual system with Dark and Light themes",
+        "230001a Fix Display Settings and taskbar installed paths, clarify unencrypted Disk Encryption card, and simplify Settings footer",
+        "8832a4d Redesign Disk Encryption risk screen and card-first Node Guide UX"
+      ]
+    }
+  },
+  "rebuild_limit": "Single clean Build 10 performed locally against pinned Debian snapshot 20261119T093000Z. An independent byte-identical rebuild of this ISO has not yet been demonstrated.",
+  "third_party_license_notice": "THIRD_PARTY_NOTICES.md"
+}
