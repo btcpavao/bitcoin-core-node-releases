@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "release": "v1.0.1",
+  "artifact_sha256": "aa43279da20707a28778e34aed5a97b60e0fd9db4cc392b3806532d2340f1d55",
+  "source_archive": {
+    "asset": "bitcoin-core-node-v1.0.1-source.tar.gz",
+    "commit": "76423bf40a58b000c39d66a9d22b2bdd55159b54",
+    "sha256": "d460fcac6d84e24777d7f825788a00e2c353aaca1967301858852cefd4eb1374",
+    "bytes": 2307772,
+    "prefix": "bitcoin-core-node-v1.0.1/",
+    "meaning": "Clean deterministic git archive of commit 76423bf40a58b000c39d66a9d22b2bdd55159b54 directly built into Build 14."
+  },
+  "build_inputs": {
+    "distribution": "Debian GNU/Linux 13 (Trixie)",
+    "architecture": "amd64",
+    "debian_snapshot": "https://snapshot.debian.org/archive/debian/20261218T082744Z",
+    "debian_security_snapshot": "https://snapshot.debian.org/archive/debian-security/20261217T215932Z",
+    "source_date_epoch": 1795080600,
+    "bitcoin_core": "32.1",
+    "full_debian_package_rebuild": true,
+    "build_id": "Build 14",
+    "built_on": "2026-12-20",
+    "method": "Clean full Debian 13 (Trixie) debootstrap + dpkg-buildpackage Calamares native build + live-build hybrid ISO via unshare/chroot builder from clean git commit."
+  },
+  "native_corresponding_source": {
+    "asset": "calamares-3.3.14-1+corenode8luks2-source.tar.gz",
+    "version": "3.3.14-1+corenode8luks2",
+    "sha256": "26946dacb8ca5396b93ab5e25de4189eae36f362050212350d82d0b68b6156e5",
+    "bytes": 7231823,
+    "prefix": "calamares-source/",
+    "method": "Full dpkg-buildpackage native Debian package build inside the clean chroot builder."
+  },
+  "commits_since_v1_0_0": [
+    "acbe1c8 Allow passphrase-free restore of unencrypted backups and align Calamares layout test",
+    "5ae6a5e Render crisp SVG/DPR logos and descriptive Settings hover help",
+    "76423bf Support restoring legacy chain-backup.json and raw blocks/chainstate folders"
+  ],
+  "validation_provenance": {
+    "host_unit_tests_on_final_commit": {
+      "commit": "76423bf40a58b000c39d66a9d22b2bdd55159b54",
+      "command": "QT_QPA_PLATFORM=offscreen python3 -m unittest discover -s tests -p 'test_*.py'",
+      "ran": 759,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 20,
+      "lint_and_guide_check": "PASS"
+    },
+    "build_14_iso_checks": {
+      "ownership_check": "PASS (82 paths)",
+      "boot_paths_check": "PASS (6 references)",
+      "hardware_packages_check": "PASS (42 packages)"
+    },
+    "hardware_acceptance": {
+      "tested_by": "publisher",
+      "build": "Build 14",
+      "iso_sha256": "aa43279da20707a28778e34aed5a97b60e0fd9db4cc392b3806532d2340f1d55",
+      "full_mainnet_blockchain_restore_verified": true
+    },
+    "kvm_vm_suite": {
+      "prior_5_scenario_suite_build": "Build 7",
+      "prior_5_scenario_suite_commit": "f137a92868abc7d441e2a2da3a7a563c99868840",
+      "prior_5_scenario_suite_iso_sha256": "ad2ed2bac0ac3466ce597531a567c3cde91239f835862e530656a048525c9e44",
+      "prior_scenarios_passed": 5,
+      "re_run_on_build_14": false,
+      "note": "Build 14 was verified by the publisher on physical hardware including full mainnet blockchain restore; an additional UEFI LUKS2 KVM run captures the v1.0.1 website documentation screenshots."
+    }
+  },
+  "rebuild_limit": "Single clean Build 14 performed locally against pinned Debian snapshots debian/20261218T082744Z and debian-security/20261217T215932Z. An independent byte-identical rebuild of this ISO has not yet been demonstrated.",
+  "third_party_license_notice": "THIRD_PARTY_NOTICES.md"
+}

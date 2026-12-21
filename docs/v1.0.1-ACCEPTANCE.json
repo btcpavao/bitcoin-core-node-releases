@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "release": "v1.0.1",
+  "source_commit": "76423bf40a58b000c39d66a9d22b2bdd55159b54",
+  "artifact": {
+    "filename": "bitcoin-core-node-v1.0.1-core32.1-amd64.iso",
+    "sha256": "aa43279da20707a28778e34aed5a97b60e0fd9db4cc392b3806532d2340f1d55",
+    "bytes": 1812643840
+  },
+  "result": "PASS_WITH_EXPLICIT_SCOPE",
+  "host_verification": {
+    "unittest": {
+      "command": "QT_QPA_PLATFORM=offscreen python3 -m unittest discover -s tests -p 'test_*.py'",
+      "tested_source_commit": "76423bf40a58b000c39d66a9d22b2bdd55159b54",
+      "qt_platform": "offscreen",
+      "ran": 759,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 20
+    },
+    "lint_and_guide_check": {
+      "result": "PASS",
+      "tested_source_commit": "76423bf40a58b000c39d66a9d22b2bdd55159b54",
+      "checks": [
+        "bash -n build-iso.sh",
+        "sh -n prepare-image.sh",
+        "python3 tools/generate-guide.py --check"
+      ]
+    },
+    "backup_and_chain_targeted_tests": {
+      "result": "PASS",
+      "suites": [
+        "tests/test_node_backup.py",
+        "tests/test_chain_backup.py",
+        "tests/test_chain_snapshot_v2.py"
+      ],
+      "ran": 36
+    },
+    "build_14_iso_checks": {
+      "result": "PASS",
+      "ownership_check_paths": 82,
+      "boot_paths_check_refs": 6,
+      "hardware_packages_check": 42
+    }
+  },
+  "hardware_verification": {
+    "build": "Build 14",
+    "iso_sha256": "aa43279da20707a28778e34aed5a97b60e0fd9db4cc392b3806532d2340f1d55",
+    "full_mainnet_blockchain_restore_verified": true,
+    "verified_by": "publisher"
+  },
+  "prior_kvm_vm_verification": {
+    "tested_on_build": "Build 7",
+    "tested_source_commit": "f137a92868abc7d441e2a2da3a7a563c99868840",
+    "tested_iso_sha256": "ad2ed2bac0ac3466ce597531a567c3cde91239f835862e530656a048525c9e44",
+    "scenarios_passed": 5,
+    "scenarios": [
+      "UEFI encrypted default install + single Plymouth unlock + autologin + passphrase rotation",
+      "Legacy BIOS encrypted whole-disk install",
+      "UEFI unencrypted opt-out with risk warnings and unattended boot",
+      "UEFI Advanced partitioning preserving EFI and ext4 data partition + LUKS2 + Vault reserve",
+      "Guest runtime security, unified backup/restore on USB, and styled lxpolkit dialog"
+    ],
+    "re_run_on_build_14": false,
+    "note": "Build 14 adds commits acbe1c8, 5ae6a5e, and 76423bf plus refreshed Debian 13 snapshots and was tested by the publisher on physical hardware including a full mainnet blockchain restore."
+  }
+}

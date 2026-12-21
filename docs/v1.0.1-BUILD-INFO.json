@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "release": "v1.0.1",
+  "release_kind": "release",
+  "artifact": {
+    "filename": "bitcoin-core-node-v1.0.1-core32.1-amd64.iso",
+    "sha256": "aa43279da20707a28778e34aed5a97b60e0fd9db4cc392b3806532d2340f1d55",
+    "bytes": 1812643840
+  },
+  "built_on": "2026-12-20",
+  "build_method": "Clean full Debian 13 (Trixie) debootstrap + dpkg-buildpackage Calamares native build + live-build hybrid ISO via unshare/chroot builder (Build 14) from clean git commit.",
+  "full_debian_package_rebuild": true,
+  "platform": {
+    "architecture": "amd64",
+    "distribution": "Debian GNU/Linux 13 (Trixie)",
+    "bitcoin_core": "32.1",
+    "native_installer_package": "3.3.14-1+corenode8luks2",
+    "debian_snapshot": "https://snapshot.debian.org/archive/debian/20261218T082744Z",
+    "debian_security_snapshot": "https://snapshot.debian.org/archive/debian-security/20261217T215932Z"
+  },
+  "source_date_epoch": 1795080600,
+  "source_commit": "76423bf40a58b000c39d66a9d22b2bdd55159b54",
+  "source_archive": {
+    "asset": "bitcoin-core-node-v1.0.1-source.tar.gz",
+    "bytes": 2307772,
+    "sha256": "d460fcac6d84e24777d7f825788a00e2c353aaca1967301858852cefd4eb1374"
+  },
+  "calamares_source_archive": {
+    "asset": "calamares-3.3.14-1+corenode8luks2-source.tar.gz",
+    "bytes": 7231823,
+    "sha256": "26946dacb8ca5396b93ab5e25de4189eae36f362050212350d82d0b68b6156e5"
+  },
+  "package_manifest": {
+    "asset": "filesystem.packages",
+    "bytes": 24075,
+    "sha256": "295c735623814b03bad6dbca2789e09034b61f8a9b61274e57cabf8cd3d7e613"
+  },
+  "guide": {
+    "asset": "NODE-GUIDE.html",
+    "bytes": 74626,
+    "sha256": "0822ab03f98ad89550cbaa5a709d7f1dc185db0a34f2234b69951342980dc69f"
+  },
+  "reproducibility": "Single clean Build 14 performed from commit 76423bf40a58b000c39d66a9d22b2bdd55159b54 against pinned Debian snapshots debian/20261218T082744Z and debian-security/20261217T215932Z; independent byte-identical rebuild comparison has not yet been demonstrated."
+}

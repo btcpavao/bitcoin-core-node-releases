@@ -27,7 +27,7 @@ cleanup() { rm -rf -- "$scratch" "$staging"; }
 trap cleanup EXIT
 source "$recipe/fetch-release.sh"
 fetch_release "$NODE_VERSION" "$scratch" "$SOURCE_DIGEST" "$SOURCE_COMMIT"
-(cd "$scratch/source" && patch --forward --batch --fuzz=0 -p1 < "$recipe/node.patch")
+[[ ! -s "$recipe/node.patch" ]] || (cd "$scratch/source" && patch --forward --batch --fuzz=0 -p1 < "$recipe/node.patch")
 if [[ $operation == source ]]; then
     cp -a "$scratch/source/." "$staging/"
 else
