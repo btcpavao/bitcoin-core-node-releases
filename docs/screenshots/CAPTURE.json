@@ -1,26 +1,50 @@
 {
   "product": "Bitcoin Core Node",
-  "release": "v0.1.0-rc.1",
-  "capture_date": "2026-11-09",
-  "iso_sha256": "5e64c8c5b3b9889104a0d160ac77c842d8d67446757704d52bf8c16e167cb059",
-  "session": "Isolated copy of the installed validation image from the published ISO; no network adapter",
-  "method": "Unaltered QEMU display capture; PNG originals. Website previews use lossless WebP.",
+  "release": "v1.0.2",
+  "capture_date": "2026-12-22",
+  "iso_sha256": "d7f32071155987253e92a93780fdb7dfd55938bba0e7925213a6f5838617af4a",
+  "session": "Fresh UEFI LUKS2 installation from the signed v1.0.2 ISO in an isolated offline QEMU/KVM VM (-nic none)",
+  "method": "Unaltered QMP framebuffer captures at 1280x800, exported as lossless PNGs. Website previews use lossless WebP.",
   "images": [
     {
       "file": "home.png",
-      "sha256": "69804c156aa4baf6b13db71462b1e5dc12b1e1a7566de264774bd4daf685c3cf",
+      "screen": "Home (Dark)",
+      "sha256": "4b033dace791664f56aef05b919431fa2c73ef519a212f558c0a0dc488ca8f06",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "home-light.png",
+      "screen": "Home (Light)",
+      "sha256": "86a8810d93cd41e0eacb2416373023b876cee131ec76ed82facabf6f5538106f",
       "width": 1280,
       "height": 800
     },
     {
       "file": "settings.png",
-      "sha256": "af76de88e12be83a11afa552bcbde1f6b017648f040ded09ffff262ed6fcd45c",
+      "screen": "Settings",
+      "sha256": "c6d6666e9ef887956497b8f085c3b602ec55a64355933e513ef032a972839f15",
       "width": 1280,
       "height": 800
     },
     {
       "file": "guide.png",
-      "sha256": "3a4150e92c3573d303bd2819697c112386d91e1be5d0ec1a254ccbdf07633901",
+      "screen": "Node Guide",
+      "sha256": "589443e9cc55f45e06d7b96a7c907ac76203d56c70743f55c9ad003342d322d2",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "backup-restore.png",
+      "screen": "Backup and Restore",
+      "sha256": "0261a3040da3d0db5c1d9236fcb26ef92dc4bd03863df747d23ea3f963aad65b",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "disk-encryption.png",
+      "screen": "Disk Encryption",
+      "sha256": "c00ecdb374dce26dd31bd1ddeeac9ba8c1d5c26de0288db94234fda17593fa2a",
       "width": 1280,
       "height": 800
     }

@@ -36,21 +36,25 @@ The release includes `bitcoin-core-node-v1.0.2-source.tar.gz`, `SOURCE-COMMIT.tx
 
 ## Screenshots
 
-Actual Bitcoin Core Node v0.1.0-rc.1 interface, captured at 1280 × 800 in a demonstration session. No personal wallets, credentials or funds are shown. Open an image to see it at full size.
+Actual Bitcoin Core Node v1.0.2 interface, captured at 1280 × 800 in a disposable offline test session. No personal wallets, credentials or funds are shown. Open an image to see it at full size.
 
 ### Node Home
 
-![image: Node Home](docs/screenshots/home.png)
+![Node v1.0.2 Home desktop in default Dark theme with ten application cards](docs/screenshots/home.png)
+
+### Node Home (Light theme)
+
+![Node v1.0.2 Home desktop in selectable Warm Stone Light theme](docs/screenshots/home-light.png)
 
 ### Node Settings
 
-![image: Node Settings](docs/screenshots/settings.png)
+![Node v1.0.2 Settings with eleven cards including Display Settings, Backup and Restore, Bitcoin Core Status, and Disk Encryption](docs/screenshots/settings.png)
 
 ### Node Guide
 
-![image: Node Guide](docs/screenshots/guide.png)
+![Node v1.0.2 card-first Node Guide showing structured Node and Vault workflows](docs/screenshots/guide.png)
 
-[Capture details](docs/screenshots/CAPTURE.json) · [Website gallery](https://btcpavao.com/bitcoin-core/debian-images/#online-node)
+[Backup and Restore](docs/screenshots/backup-restore.png) · [Disk Encryption](docs/screenshots/disk-encryption.png) · [Capture details](docs/screenshots/CAPTURE.json) · [Website gallery](https://btcpavao.com/bitcoin-core/debian-images/#online-node)
 
 ## Scope and source
 
